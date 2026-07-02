@@ -5,14 +5,3 @@ seaborn
 networkx
 streamlit
 scikit-learn
-tensorflow
-h5py
-pyresample
-pooch
-xarray
-rioxarray
-netCDF4
-openpyxl
-Pillow
-transformers
-sentencepiece
